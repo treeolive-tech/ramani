@@ -1,12 +1,12 @@
 # ramani: pyproject.toml
 [build-system]
-requires = ["uv_build>=0.13.10,<0.14.0"]
+requires = ["uv_build>=0.13.13,<0.14.0"]
 build-backend = "uv_build"
 
 [project]
 name = "ramani"
 version = "0.1.1"
-description = "Ramani (Swahili for “map”): keeps each file's path as a comment on its first line, updates it when files move, and prints your project as a tree."
+description = "Ramani (Swahili for “map”): keep a path comment at the top of every source file, refreshed when files move."
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
@@ -15,7 +15,15 @@ maintainers = [
     { name = "Kevin Wasike Wakhisi", email = "kevin@treeolive.tech" },
 ]
 requires-python = ">=3.13"
-keywords = ["comments", "paths", "tree", "project-structure", "cli", "swahili"]
+keywords = [
+    "comments",
+    "paths",
+    "tree",
+    "project-structure",
+    "cli",
+    "swahili",
+    "treeolive",
+]
 classifiers = [
     "Development Status :: 5 - Production/Stable",
     "Environment :: Console",
@@ -29,7 +37,7 @@ classifiers = [
     "Topic :: Software Development",
     "Topic :: Utilities",
 ]
-dependencies = ["pyperclip>=1.11.0", "termcolor>=3.3.0"]
+dependencies = ["pyperclip>=1.11.0", "termcolor>=3.4.0"]
 
 [project.scripts]
 ramani = "ramani:main"
