@@ -6,13 +6,15 @@
   One comment at the top of each file says where it sits in your project, and it follows the file when it moves.
 </p>
 
-<p align="center">
-  <a href="https://pypi.org/project/ramani/"><img alt="PyPI version" src="https://img.shields.io/pypi/v/ramani?color=006600&label=pypi"></a>
-  <a href="https://www.python.org/"><img alt="Python 3.13+" src="https://img.shields.io/badge/python-3.13%2B-3776AB?logo=python&logoColor=white"></a>
-  <a href="https://docs.astral.sh/uv/"><img alt="Built with uv" src="https://img.shields.io/badge/built%20with-uv-DE5FE9"></a>
-  <img alt="MIT license" src="https://img.shields.io/badge/license-MIT-blue">
-  <img alt="ramani means map in Swahili" src="https://img.shields.io/badge/ramani-Swahili%20for%20%22map%22-006600">
-</p>
+<div align="center">
+
+[![PyPI version](https://img.shields.io/pypi/v/ramani?color=006600&label=pypi)](https://pypi.org/project/ramani/)
+[![Python 3.13+](https://img.shields.io/badge/python-3.13%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Built with uv](https://img.shields.io/badge/built%20with-uv-DE5FE9)](https://docs.astral.sh/uv/)
+![MIT license](https://img.shields.io/badge/license-MIT-blue)
+![ramani means map in Swahili](https://img.shields.io/badge/ramani-Swahili%20for%20%22map%22-006600)
+
+</div>
 
 <p align="center">
   <a href="#install">Install</a> ·
@@ -471,7 +473,7 @@ Ramani has two small runtime dependencies: [`termcolor`](https://pypi.org/projec
 
 ## License
 
-MIT © Treeolive Tech Ltd. Use it, change it, ship it; just keep the copyright notice.
+MIT © Kevin Wasike Wakhisi. Use it, change it, ship it; just keep the copyright notice.
 
 ---
 

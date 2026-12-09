@@ -1,28 +1,30 @@
 # ramani: pyproject.toml
 [build-system]
-requires = ["uv_build>=0.13.13,<0.14.0"]
+requires = ["uv_build>=0.13.14,<0.14.0"]
 build-backend = "uv_build"
 
 [project]
 name = "ramani"
-version = "0.1.1"
+version = "0.1.2"
 description = "Ramani (Swahili for “map”): keep a path comment at the top of every source file, refreshed when files move."
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
-authors = [{ name = "Kevin Wasike Wakhisi", email = "kevin@treeolive.tech" }]
-maintainers = [
-    { name = "Kevin Wasike Wakhisi", email = "kevin@treeolive.tech" },
-]
+authors = [{ name = "Kevin Wasike Wakhisi", email = "kevin@kvnwaks.me" }]
+maintainers = [{ name = "Kevin Wasike Wakhisi", email = "kevin@kvnwaks.me" }]
 requires-python = ">=3.13"
 keywords = [
+    "waks-space",
+    "python-package",
+    "ramani",
+    "swahili",
+    "map",
+    "cli",
+    "project-structure",
     "comments",
     "paths",
     "tree",
-    "project-structure",
-    "cli",
-    "swahili",
-    "treeolive",
+    "mermaid",
 ]
 classifiers = [
     "Development Status :: 5 - Production/Stable",
@@ -43,7 +45,7 @@ dependencies = ["pyperclip>=1.11.0", "termcolor>=3.4.0"]
 ramani = "ramani:main"
 
 [project.urls]
-Repository = "https://github.com/treeolive-tech/ramani.git"
+Repository = "https://github.com/waks-space/ramani.git"
 
 [dependency-groups]
 dev = ["pytest>=9.2.0", "pre-commit>=4.7.0"]
